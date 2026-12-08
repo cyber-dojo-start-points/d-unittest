@@ -1,5 +1,5 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/d_unittest:2511a90@sha256:7f1757d8e559d8a22119fbc46c67ccd87d2e68b153b14bdc1e60f9a8a3cdf2f1",
+  "image_name": "ghcr.io/cyber-dojo-languages/d_unittest:67860e7@sha256:e82f70ed6c6853a8575577835c3b4c399656d4e60a6fd9e4934473cceea7995e",
   "display_name": "D 2.113.0, unittest",
   "language": [
     "D",
